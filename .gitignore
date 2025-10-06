@@ -1,0 +1,15 @@
+.env
+__pycache__
+venv/
+documents/
+test_documents/
+results/
+# Sensitive files - never commit these!
+*.json
+!requirements.json
+!package.json
+!package-lock.json
+token.json
+gmail_token.json
+drive_token.json
+credentials.json
